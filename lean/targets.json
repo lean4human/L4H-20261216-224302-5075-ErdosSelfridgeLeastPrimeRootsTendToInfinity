@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-224302-5075-ErdosSelfridgeLeastPrimeRootsTendToInfinity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "ea0f7575a2bba4242f5d5b7cb9aa8b6ccd546382c24f985b618a6b08d6920462",
+      "source": {
+        "revision": "78bae714c78e67e26013b40d5b8754cf59f99d4d",
+        "path": "README.md",
+        "sha256": "da634dfa353c93b509af96b166a3cd06509e3e0c6f6787f7f54963caccbfa7ce",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Paul Erdős, Problems in number theory and combinatorics (1977). Printed p. 53, the paragraph beginning “Denote by” the least prime of the class, at “I conjectured”.",
+        "prior_credit": "Paul Erdős states his divergence conjecture in the 1977 proceedings. Erdős and John L. Selfridge jointly introduced the classification."
+      },
+      "reading": {
+        "en": {
+          "statement": "Erdős conjectured that $p_r^{1/r}\to+infty$ as $r\toinfty$. Is it true that for every real $B$ there is a positive integer $R$ such that $p_r^{1/r}>B$ for all $rge R$?",
+          "title": "Erdős’s divergence conjecture for the roots of the least primes in the plus classes",
+          "value": "The target identifies each minimum by membership and minimality and states eventual exceedance of every real bound."
+        },
+        "zh": {
+          "statement": "埃尔德什猜想当 $r\toinfty$ 时，$p_r^{1/r}\to+infty$。是否对每个实数 $B$，都存在正整数 $R$，使得所有 $rge R$ 都满足 $p_r^{1/r}>B$？",
+          "title": "埃尔德什关于加一分级中各级最小素数按级别取方根后趋于无穷的猜想",
+          "value": "形式化目标用成员资格和最小性确定各级最小素数，并要求按级别取方根后的值最终超过任意给定的实数界。"
+        }
+      }
+    }
+  }
 }
